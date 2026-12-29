@@ -1,0 +1,27 @@
+name	printed	decimals	role	place_in_paper
+aNE	0.502780412	9	main	Proposition B.1, page 66
+aCO	0.154777371	9	main	Proposition B.1, page 66
+aNE	0.502780	6	side	Table B.1, page 68
+aCO	0.154777	6	side	Table B.1, page 68
+p1	0.85	2	side	page 66 ("p1 = 0.85")
+B	1	0	side	page 66 ("B = 1")
+Y_NE	0.364074	6	side	Table B.1, page 68
+Y_CO	0.607465	6	side	Table B.1, page 68
+Pi_NE	0.146464	6	side	Table B.1, page 68
+Pi_CO	0.182362	6	side	Table B.1, page 68
+p_NE	0.862158	6	side	Table B.1, page 68
+p_CO	0.825897	6	side	Table B.1, page 68
+u_owner_NE	-3.938707	6	side	Table B.1, page 68
+u_owner_CO	-3.632382	6	side	Table B.1, page 68
+u_worker_NE	-1.876997	6	side	Table B.1, page 68
+u_worker_CO	-0.903506	6	side	Table B.1, page 68
+u_outside_NE	-0.014357	6	side	Table B.1, page 68
+u_outside_CO	-0.021351	6	side	Table B.1, page 68
+transfer_L	0.035898310	9	side	page 68 ("L ~ 0.035898310")
+owner_gain_after_transfer	0.034375	6	side	page 68 ("each owner group gains 0.034375")
+outside_owner_gain_after_transfer	0.034375	6	side	page 68 ("each owner group gains 0.034375")
+worker_gain	0.973490	6	side	page 68 ("workers gain 0.973490")
+capacity_share_NE	0.18	2	side	page 68 ("18% of capacity at Nash")
+capacity_share_CO	0.30	2	side	page 68 ("30% under restraint")
+capacity_share_a0	0.43	2	side	page 68 ("43% with no automation")
+page11_ratio_aNE_over_aCO	2	0	side	page 11 ("twice the cooperatively efficient rate")

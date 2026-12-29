@@ -1,0 +1,4 @@
+file	public_address	date	sha256	note
+1.pdf (not in this folder)	https://arxiv.org/abs/2603.20617 (version 4)	2026-12-21	c27647c3314249106f802ff0ca155a12937dc168fc39189cf2414f07713a6cd2	the paper; parameters typed from it into params.tsv and figure1.tsv
+params.tsv	typed from (B.11), page 66	2026-12-29	9532ee142a9dcc1c8b9d294b1a6749b34e50b9ec082f9ef4e59cdaee4cdbf751	no data are used
+figure1.tsv	typed from the Figure 1 caption (page 12) and page 11	2026-12-29	5706e274dcd69817c9c9ba2dc14be1f3d6a356ce117ba87495b621ecc31bbdd2	

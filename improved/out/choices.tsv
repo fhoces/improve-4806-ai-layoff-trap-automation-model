@@ -1,0 +1,12 @@
+choice	option_taken	why	place_in_paper
+which result carries the level	Proposition B.1 (aNE and aCO of the solved GE example)	the headline (Proposition 1(iii)) is a formula; B.1 is the only result printed in digits (precedent 1817)	Appendix B.4, page 66
+match rule	within 4 percent and rounds to the printed digits (9 decimals for aNE, aCO)	brief's full rule; the band alone would pass nearby wrong variants	Proposition B.1, page 66
+regime	R = 1, workers do not borrow	the regime the paper solves and verifies for this example	Appendix B.2 and proof of B.1, pages 64 and 66
+(Y, p) for given (a, K)	solve the two linear equations (B.5); closed form (B.6) as cross-check only	build from the market-clearing equations, not from the paper's solution	(B.5), (B.6), pages 64 and 65
+Nash	root of the own first-order condition at the symmetric point; global best response checked on a grid; uniqueness by the paper's exact Bernstein argument (test/test_uniqueness.py, added at the second check)	the paper states the Nash equilibrium is unique and symmetric	(B.8), Proposition B.1, pages 65 and 66
+coordinated	root of the derivative of symmetric owner utility; global maximum checked on a grid	the paper defines it as the maximizer of mean operating-owner utility	page 65, Proposition B.1
+solver and tolerance	mpmath findroot, anderson, bracket (0.001, 0.999), 40 digits, tol 1e-30	not printed; 9 printed decimals need high precision	not printed
+utilities in Table B.1	per-capita log C0 + beta log C1 from (B.2) with budgets (B.3) at R = 1; workers less chi H	as defined on page 64	(B.2), (B.3), page 64; Table B.1, page 68
+compensation	L = PiCO - PiNE moved from operating owners to outside owners in terminal M	as described	page 67
+Figure 1 N axis	N continuous from 1 to 7	axes show no integer marks; paper shades contour bands, ours shades continuously	Figure 1, page 12
+k for the page 11 ratio	k = 1	not printed; the ratio is the same for every k > s, which the paper assumes there	page 11

@@ -1,0 +1,36 @@
+result	role	check	ours	printed	note	place
+PASS	main	aNE	ours 0.502780411943	printed 0.502780412	band ok, rounds to 0.502780412 ok	Proposition B.1, page 66
+PASS	main	aCO	ours 0.154777370773	printed 0.154777371	band ok, rounds to 0.154777371 ok	Proposition B.1, page 66
+PASS	side	aNE	ours 0.502780411943	printed 0.502780	band ok, rounds to 0.502780 ok	Table B.1, page 68
+PASS	side	aCO	ours 0.154777370773	printed 0.154777	band ok, rounds to 0.154777 ok	Table B.1, page 68
+PASS	side	p1	ours 0.85	printed 0.85	band ok, rounds to 0.85 ok	page 66 ("p1 = 0.85")
+PASS	side	B	ours 1.0	printed 1	band ok, rounds to 1 ok	page 66 ("B = 1")
+PASS	side	Y_NE	ours 0.364074381369	printed 0.364074	band ok, rounds to 0.364074 ok	Table B.1, page 68
+PASS	side	Y_CO	ours 0.607465028811	printed 0.607465	band ok, rounds to 0.607465 ok	Table B.1, page 68
+PASS	side	Pi_NE	ours 0.146463679998	printed 0.146464	band ok, rounds to 0.146464 ok	Table B.1, page 68
+PASS	side	Pi_CO	ours 0.182361989621	printed 0.182362	band ok, rounds to 0.182362 ok	Table B.1, page 68
+PASS	side	p_NE	ours 0.862157898992	printed 0.862158	band ok, rounds to 0.862158 ok	Table B.1, page 68
+PASS	side	p_CO	ours 0.825896980181	printed 0.825897	band ok, rounds to 0.825897 ok	Table B.1, page 68
+PASS	side	u_owner_NE	ours -3.93870701776	printed -3.938707	band ok, rounds to -3.938707 ok	Table B.1, page 68
+PASS	side	u_owner_CO	ours -3.63238179003	printed -3.632382	band ok, rounds to -3.632382 ok	Table B.1, page 68
+PASS	side	u_worker_NE	ours -1.8769965286	printed -1.876997	band ok, rounds to -1.876997 ok	Table B.1, page 68
+PASS	side	u_worker_CO	ours -0.903506200918	printed -0.903506	band ok, rounds to -0.903506 ok	Table B.1, page 68
+PASS	side	u_outside_NE	ours -0.0143567329453	printed -0.014357	band ok, rounds to -0.014357 ok	Table B.1, page 68
+PASS	side	u_outside_CO	ours -0.0213508353172	printed -0.021351	band ok, rounds to -0.021351 ok	Table B.1, page 68
+PASS	side	transfer_L	ours 0.0358983096232	printed 0.035898310	band ok, rounds to 0.035898310 ok	page 68 ("L ~ 0.035898310")
+PASS	side	owner_gain_after_transfer	ours 0.0343747095695	printed 0.034375	band ok, rounds to 0.034375 ok	page 68 ("each owner group gains 0.034375")
+PASS	side	outside_owner_gain_after_transfer	ours 0.0343747095695	printed 0.034375	band ok, rounds to 0.034375 ok	page 68 ("each owner group gains 0.034375")
+PASS	side	worker_gain	ours 0.973490327682	printed 0.973490	band ok, rounds to 0.973490 ok	page 68 ("workers gain 0.973490")
+PASS	side	capacity_share_NE	ours 0.182037190684	printed 0.18	band ok, rounds to 0.18 ok	page 68 ("18% of capacity at Nash")
+PASS	side	capacity_share_CO	ours 0.303732514405	printed 0.30	band ok, rounds to 0.30 ok	page 68 ("30% under restraint")
+PASS	side	capacity_share_a0	ours 0.433194154489	printed 0.43	band ok, rounds to 0.43 ok	page 68 ("43% with no automation")
+PASS	side	page11_ratio_aNE_over_aCO	ours 1.999999999	printed 2	band ok, rounds to 2 ok	page 11 ("twice the cooperatively efficient rate")
+PASS	side	aCO equals the root of cubic (B.12)	ours 0.154777370772613	cubic root 0.154777370772613	gap < 1e-20	(B.12), page 67
+PASS	internal	argmax of joint profits equals aCO (page 67)	0.154777370772613
+PASS	internal	argmin of p along K = kappa a^2/2 equals aCO (page 67)	0.154777370772613
+PASS	internal	linear solve of (B.5) equals closed form (B.6); (B.7) equals utility from (B.2)-(B.3); Pi = B - (1-e)p	4.59177480789956e-41
+PASS	internal	regime R = 1, bW = 0 valid at both points	yes
+PASS	internal	best response to aNE on a 20001-point grid within 1e-4 of aNE	0.5028
+PASS	internal	maximum of coordinated utility on a 20001-point grid within 1e-4 of aCO	0.1548
+PASS	internal	symmetric Nash first-order condition changes sign once on (0, 1)	1.0
+PASS	internal	parameters in params.tsv equal those of (B.11) in the paper text	yes

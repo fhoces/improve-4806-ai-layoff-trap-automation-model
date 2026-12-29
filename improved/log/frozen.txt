@@ -1,0 +1,82 @@
+FROZEN NOTE, study 4806, "The AI Layoff Trap", Brett Hemenway Falk and Gerry Tsoukalas (arXiv 2603.20617, version 4, 20 November 2026)
+Written before any result of our code was seen. Clock (from the command date, pasted as printed): Tue Dec 29 13:26:45 PST 2026
+
+1. What carries the level
+- The headline, Proposition 1(iii) (page 10): the gap between competitive and cooperative automation is l(1 - 1/N)/k. A formula, no
+  computed number. It cannot carry a level by itself.
+- Runner-up that carries the level (a rule of the census project: a secondary result can carry the level when the headline cannot): the solved general equilibrium example of Appendix B, Proposition B.1 (page 66).
+  It is the only result printed in digits. Main numbers:
+    aNE (symmetric Nash automation rate)            printed 0.502780412  ("aNE ~ 0.502780412", Proposition B.1, page 66)
+    aCO (maximizer of mean operating-owner utility) printed 0.154777371  ("aCO ~ 0.154777371", Proposition B.1, page 66)
+  Both must match for the level.
+- Side numbers (a miss keeps the level and is reported as a miss): Table B.1 (page 68), all 14 cells (common automation, gross output Y,
+  operating profits Pi, outside price p, operating-owner, worker and outside-owner utility, Nash and coordinated); p1 = 0.85 and B = 1
+  (page 66); the transfer L ~ 0.035898310, owner gain 0.034375 and worker gain 0.973490 after compensation (page 68); output as share of
+  capacity 18%, 30%, 43% (Nash, restraint, no automation; page 68); aCO as root of the cubic (B.12) (page 67); the statement that aCO also
+  maximizes joint current profits and minimizes p along K = kappa a^2/2 (pages 65 to 67).
+- Side item from the main text: Figure 1 (page 12) drawn from Proposition 1 with the caption's values, and the page 11 statement "twice the
+  cooperatively efficient rate" (c/w = 0.30, lambda = 0.5, eta = 0.30, N to infinity). Figure 1 prints no digits; it is compared by eye only.
+  Target read off a figure: band alone, no rounding test (rule of the census project, 29 December 2026). The "twice" statement: printed 2, ratio aNE/aCO.
+
+2. Match rule (in the census project's words)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant
+or "no effect", it must round to the printed digits. Both conditions hold together. Here the band would also pass nearby wrong variants of
+the model, so every number printed in digits must round to its printed digits (aNE and aCO to 9 decimals; Table B.1 to 6 decimals; L to 9
+decimals; gains to 6 decimals; capacity shares to whole percent). A number that rounds to the printed one but lies outside the 4 percent
+band is a miss.
+
+3. Level rule (the census project's, before any result)
+The values of the example (B.11) are the authors' own illustrative assumptions ("These values specify an existence example; they are not a
+calibration", page 66). A model that needs no data, run on the study's own assumptions, matched: 7 (the census project's scale).
+If a value turns out to come from data or unpublished work: 6 on a match. A miss of aNE or aCO: 5.
+
+4. Inputs
+- No data. The paper: arXiv 2603.20617v4, https://arxiv.org/abs/2603.20617, PDF sha256 c27647c3314249106f802ff0ca155a12937dc168fc39189cf2414f07713a6cd2.
+- Parameters of (B.11), page 66, typed into inputs/params.tsv with their place: N = 7, w = 0.8, c = 0.1, kappa = 0.5, Ybar = 2, beta = 1,
+  chi = 0.1, thetaW = 0.95, thetaO = 0.20, e = 0.01, omegaW = 1, omegaF = 0.10, omegaX = 0.05. When the paper's text file is given, the
+  code checks that each value appears in the (B.11) sentence.
+- Figure 1 caption values (page 12): w = 1; (a) lambda = 0.5, eta = 0, k = 1; (b) c = 0.60, eta = 0, k = 1; (c) c = 0.60, lambda = 1, k = 1.
+
+5. Method (from the printed equations; complete for a stranger)
+- Regime: R = 1, workers do not borrow (bW = 0), as the paper solves and verifies (page 64, B.2). p1 and B from (B.4).
+- For an automation profile summarised by mean a and installation K: solve the two linear equations (B.5) for (Y, p), with worker income
+  IW = w(1 - a)Y + e p (page 64, "IW = wH + ep", H = (1 - a)Y). The closed form (B.6) is used only as a cross-check.
+- Owner utility of firm i (B.7): u = (1 + beta) log[(J + omegaF)/(1 + beta)] + beta log beta - (1 - thetaO)(log p + beta log p1), with
+  J(x, a, K) = [1 - w + (w - c)x] Y(a, K) - (kappa/2) p(a, K) x^2. Cross-check: the same utility from (B.2) and (B.3) directly.
+- Nash: firm i chooses x with rivals at m; a = (x + (N - 1)m)/N, K = kappa (x^2 + (N - 1) m^2)/(2N) (from B.1). The derivative of u in x is
+  taken symbolically (sympy, exact rational parameters), set x = m, and the root in (0, 1) is found.
+- Coordinated: maximize u at the symmetric profile x = a = m, K = kappa a^2/2; the derivative in a is taken symbolically and its root in
+  (0, 1) is found.
+- Solver (not printed; frozen here): mpmath.findroot with solver "anderson" on the bracket (0.001, 0.999), mp.dps = 40, tol 1e-30.
+  Results reported to 12 decimals. Global checks: (i) at m = aNE the best response over a grid of 20001 points of x in [0, 1] lies within
+  1e-4 of aNE; (ii) the symmetric first-order condition changes sign once on a grid of 2001 points; (iii) the coordinated utility on a
+  grid of 20001 points of a has its maximum within 1e-4 of aCO.
+- Worker and outside-owner utility for the side checks: per-capita log C0 + beta log C1 (B.2), C = m p^(-(1 - theta)) with M price one;
+  workers spend IW at date 0 and omegaW at date 1, less chi H; outside owners have wealth (1 - e)p + omegaX + p1 (R = 1).
+- Compensation: L = PiCO - PiNE taken from operating owners (terminal M), given to outside owners; owner gain and worker gain as on page 68.
+- Figure 1: alpha_NE = min(max((s - l/N)/k, 0), 1), alpha_CO = min(max((s - l)/k, 0), 1), s = w - c, l = lambda(1 - eta)w, N continuous
+  from 1 to 7 as on the axes, shading white at 0 to black at 0.50 and above, dashed N* = l/s.
+- Page 11 "twice": the same formulas at w = 1, c = 0.3, lambda = 0.5, eta = 0.3, k = 1 (k not printed; the ratio does not depend on k when
+  k > s), N = 1e9 as the limit.
+
+6. Choices the paper leaves open
+- Solver and tolerance (above). Reason: not printed; a high-precision root is needed to test 9 printed decimals.
+- k for the page 11 statement: 1, the value of every Figure 1 panel; the ratio is the same for every k > s (page 11 states k > s).
+- N continuous in Figure 1 (the axes run from 1 to 7 with no marked integers).
+
+7. Tests that must fail (planted errors, each must fail at least one check of aNE or aCO)
+- P1 wrong demand-loss term: worker income ignores displacement, IW = wY + e p (no (1 - a)).
+- P2 N wrong in the competitive first-order condition: the firm treats its choice as moving the mean one for one (da/dx = 1, dK/dx = kappa x).
+- P3 N wrong the other way: the firm ignores its own effect on the aggregates (da/dx = 0, dK/dx = 0).
+- P4 wrong aggregation: total installation K = sum kappa a_i^2/2 (the /N dropped).
+- P5 wrong demand weight: worker spending share thetaO in place of thetaW in (B.5).
+
+8. What had been seen of the result before this note
+Only the printed numbers of the paper (Proposition B.1, Table B.1, page 68 text). Nothing of our code had run. While reading, the worker
+utility at Nash was recomputed by hand from the printed Table B.1 cells (about -1.877, as printed); that uses printed outputs, not our
+solution of the model.
+
+9. Search for materials since the score (29 December 2026, 4 requests): gh search repos "AI layoff trap" (4 repositories, none of the
+authors, as at the reading); datacite_search (no candidate); arXiv page (still v4, no code link); repository list of the user bhemen (no
+new repository of the study). No package of the authors.
+[Public copy, 29 December 2026: internal names of rules and rulings of the census project were replaced by plain descriptions; nothing else changed.]
