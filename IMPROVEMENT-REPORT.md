@@ -5,14 +5,14 @@
 | Study | The AI Layoff Trap |
 | Authors | Brett Hemenway Falk and Gerry Tsoukalas, 2026 |
 | Version used | arXiv 2603.20617, version 4, 20 November 2026, https://arxiv.org/abs/2603.20617 |
-| Census score before | 3 of 7: a theoretical model stated in full, with its assumptions, formulas and proofs printed; no code published |
-| Census score after | 7 of 7: the solved general equilibrium example of Appendix B computed again from the printed equations and the authors' own illustrative values; both automation rates agree to all nine printed decimals; mark "a secondary output (Appendix B example); values are the authors' illustrative assumptions" |
+| Census score before | 2 of 6: a theoretical model stated in full, with its assumptions, formulas and proofs printed; no code published |
+| Census score after | 6 of 6: the solved general equilibrium example of Appendix B computed again from the printed equations and the authors' own illustrative values; both automation rates agree to all nine printed decimals; mark "a secondary output (Appendix B example); values are the authors' illustrative assumptions" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.06 dollars at API list prices: 2.07 for the searches, the code and its checks and 2.99 for the second check and this repository |
 
 ## 1. Summary
-The paper's headline is a formula: competing firms automate more than is best for them together, by a gap of l(1 - 1/N)/k (Proposition 1). No code was published, and a formula alone is not a computed number. This repository adds Python code that solves the paper's worked general equilibrium example (Appendix B, Proposition B.1) from its printed equations and values, and redraws Figure 1 from Proposition 1. The Nash automation rate (0.502780412) and the coordinated rate (0.154777371) come out as printed, and so do all 14 cells of Table B.1, which supports a level of 7 for a model that needs no data.
+The paper's headline is a formula: competing firms automate more than is best for them together, by a gap of l(1 - 1/N)/k (Proposition 1). No code was published, and a formula alone is not a computed number. This repository adds Python code that solves the paper's worked general equilibrium example (Appendix B, Proposition B.1) from its printed equations and values, and redraws Figure 1 from Proposition 1. The Nash automation rate (0.502780412) and the coordinated rate (0.154777371) come out as printed, and so do all 14 cells of Table B.1, which supports a level of 6 for a model that needs no data.
 
 ## 2. What the authors published
 The paper only. It uses no data (its data statement says so). It says that the replication code that checks one step of the proof of Proposition B.1 in exact arithmetic will come out with a replication package, and that the authors share it on request until then. That code is not public and was not used. On 29 December 2026 we searched GitHub for "AI layoff trap" (four repositories, none by the authors), DataCite (nothing), the arXiv page (still version 4, no code link) and the public repositories of the first author on GitHub (none for this study). The census reading of 26 December had also searched the authors' sites and several archives and found nothing by the authors. Three replications by other people exist (on Zenodo and GitHub); they were not opened or used here.
